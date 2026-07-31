@@ -1,0 +1,36 @@
+{
+  "name": "islamic-prayer-utility",
+  "version": "1.0.0",
+  "description": "A beautiful CLI utility that displays accurate Islamic prayer times, Hijri date, and Sunnah times based on your current location.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "prayer": "node index.js"
+  },
+  "keywords": [
+    "islamic",
+    "prayer-times",
+    "adhan",
+    "hijri-date",
+    "salah",
+    "namaz",
+    "qibla",
+    "sunnah",
+    "cli",
+    "muslim"
+  ],
+  "author": "Irfan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irfancode/islamic-prayer-utility"
+  },
+  "bugs": {
+    "url": "https://github.com/irfancode/islamic-prayer-utility/issues"
+  },
+  "homepage": "https://github.com/irfancode/islamic-prayer-utility#readme",
+  "dependencies": {
+    "adhan": "^4.4.3",
+    "moment-hijri": "^3.0.0"
+  }
+}

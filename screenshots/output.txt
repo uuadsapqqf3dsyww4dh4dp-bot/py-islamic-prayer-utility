@@ -1,0 +1,34 @@
+$ node index.js
+
+══════════════════════════════════════════════════
+   ISLAMIC PRAYER TIMES & HIJRI DATE
+══════════════════════════════════════════════════
+
+📍 Location:
+   Singapore, Singapore
+   Coordinates: 1.3600°N, 103.8920°E
+
+📅 Gregorian Date:
+   Thursday, April 2, 2026
+
+🌙 Islamic (Hijri) Date:
+   14 Shawwal 1447 AH
+
+🕌 Prayer Times:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Fajr:        5:55 AM
+   Sunrise:     7:04 AM
+   Dhuhr:       1:09 PM
+   Asr:         4:15 PM
+   Maghrib:     7:12 PM
+   Isha:        8:17 PM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 Sunnah Times:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Middle of Night:  12:34 AM
+   Last Third:       2:21 AM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏰ Next Prayer: Dhuhr at 1:09 PM
+   Time remaining: 3h 51m
